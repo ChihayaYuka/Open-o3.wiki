@@ -332,13 +332,3 @@ print(f"Best Top_P: {best_top_p}")
 ### 8. Contributing
 
 Contributions to the `o3` Reasoning Framework are welcome! Please submit pull requests with detailed descriptions of the changes.
-
-### 9. License
-
-[Specify the license here, e.g., MIT License]
-
-### 10. Contact
-
-For questions and support, please contact [Your Email Address].
-
-This Wiki provides a comprehensive overview of the `o3` Reasoning Framework, including its architecture, functionalities, and usage. It is designed to help both developers and users understand and utilize the framework effectively.  I have added specific examples to make the wiki more practical and user-friendly.  Remember to replace placeholders like "[Your Email Address]" and "[Specify the license here, e.g., MIT License]" with the actual information.  Also, consider adding more detailed explanations and diagrams where necessary to further enhance the wiki's clarity.
